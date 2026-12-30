@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><meta charset="utf-8"><title>Muse Einstellungen</title><link rel="stylesheet" href="options.css"></head>
+<body>
+<h1>Muse Einstellungen</h1>
+<form id="form">
+  <section>
+    <h2>Server</h2>
+    <label>Adresse von Splash <input id="baseUrl" type="url" required></label>
+    <label>API-Key (leer, wenn keiner nötig) <input id="apiKey" type="password" autocomplete="off"></label>
+    <div class="row"><button type="button" id="test">Verbindung testen</button><span id="testResult" role="status"></span></div>
+  </section>
+  <section>
+    <h2>Verhalten</h2>
+    <label>Denkaufwand
+      <select id="effort">
+        <option value="none">aus</option><option value="low">niedrig</option><option value="medium">mittel</option>
+        <option value="high">hoch</option><option value="xhigh">sehr hoch</option>
+      </select>
+    </label>
+    <label>Höchstens Schritte pro Prompt <input id="maxSteps" type="number" min="1" max="100" step="1" required></label>
+  </section>
+  <section>
+    <h2>Fernsteuerung</h2>
+    <p>Andere Programme schicken Muse Aufträge über einen Port auf diesem Mac. Wer den Schlüssel hat, steuert diesen Browser mit deinen Anmeldungen.</p>
+    <label class="check"><input id="enabled" type="checkbox"> Fernsteuerung einschalten</label>
+    <label class="check"><input id="lan" type="checkbox"> Auch für andere Geräte im LAN (unverschlüsselt)</label>
+    <label>Port <input id="port" type="number" min="1024" max="65535" step="1" required></label>
+    <label>Schlüssel <input id="token" readonly></label>
+    <div class="row"><button type="button" id="copy">Schlüssel kopieren</button><button type="button" id="renew">Neuen Schlüssel erzeugen</button></div>
+    <p id="remoteState" role="status"></p>
+    <pre id="example"></pre>
+  </section>
+  <div class="row"><button id="save">Speichern</button><span id="saved" role="status"></span></div>
+</form>
+<script type="module" src="options.js"></script>
+</body>
+</html>

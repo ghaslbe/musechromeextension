@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Muse</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header>
+  <span id="dot" title="Verbindung wird geprüft"></span>
+  <span id="tab">Muse</span>
+  <button id="new" title="Neuer Chat">Neu</button>
+  <button id="gear" title="Einstellungen" aria-label="Einstellungen">⚙</button>
+</header>
+<main id="log">
+  <div id="empty">
+    <p>Frag etwas zur offenen Seite.</p>
+    <button class="quick">Fasse diese Seite zusammen</button>
+    <button class="quick">Was ist auf dem Bildschirm zu sehen?</button>
+    <button class="quick">Erkläre den markierten Text</button>
+  </div>
+</main>
+<footer>
+  <div id="thumbs"></div>
+  <textarea id="input" rows="2" placeholder="Nachricht an Muse …"></textarea>
+  <div class="row">
+    <label title="Seitentext und Markierung mitschicken"><input type="checkbox" id="readPage"> Text</label>
+    <label title="Sichtbaren Ausschnitt als Bild mitschicken"><input type="checkbox" id="seePage"> Bild</label>
+    <label title="Muse darf Seiten öffnen, klicken und scrollen."><input type="checkbox" id="act"> Klicken</label>
+    <label title="Kaufen, Bezahlen, Löschen, Absenden, Anmelden und Ähnliches. Jeder Klick wird einzeln bestätigt"><input type="checkbox" id="risky"> Heikle Buttons</label>
+    <label title="Muse darf HTML, CSS, Skripte, Konsole und Netzwerk lesen (Zugangsdaten werden ausgeblendet)"><input type="checkbox" id="dev"> Entwickler</label>
+    <button id="attach" title="Bild anhängen (auch per Einfügen oder Ziehen)">+ Datei</button>
+    <input type="file" id="file" accept="image/*" multiple hidden>
+    <button id="send">Senden</button>
+  </div>
+</footer>
+<script type="module" src="panel.js"></script>
+</body>
+</html>

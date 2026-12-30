@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Muse Seitenleiste",
+  "version": "1.5.0",
+  "description": "Chat mit Muse (Splash) neben der offenen Webseite. Liest Seitentext und sieht den sichtbaren Ausschnitt. Kann auf Wunsch klicken.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA3WcKa9qQZiUrQsm+C53L8/ZTvgU074grO6GrWdJeqwneV4hEDdKoZjVoUoygGZGJeqoOc+Z+9k8s84QU32hRqfKSlNWNmCBu9Zp0e1QzNvX12tUoz+BsbJ6qal+cGGdh1VgACBxFkWD4v1x9+QxGZ1imLY/E7HxXhMbx97reT/BXHRzPVSybY80wGgjri9MrPBoqYSMubvyd+4Kn1kzVL1cz+0R6TMA1EX+ZQJop47E9GCjqeUvAn+aX9xO6txxfrPvFaUZvRoKa5A0UGhk78GicH2jIJoYEy/yj2N77rqPy9Mx9yq+NJEzk23Mod0M5J6KYzrYumGFyvMLfF6AswQIDAQAB",
+  "minimum_chrome_version": "116",
+  "permissions": ["sidePanel", "scripting", "storage", "tabs", "debugger", "nativeMessaging"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "side_panel": { "default_path": "panel.html" },
+  "action": { "default_title": "Muse öffnen" },
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+M", "mac": "MacCtrl+M" } }
+  },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
